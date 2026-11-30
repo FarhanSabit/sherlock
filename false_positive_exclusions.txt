@@ -2,6 +2,7 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Blogger
 Chatujme.cz
 Codolio
@@ -36,6 +37,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+igromania
 interpals
 mercadolivre
 opennet
