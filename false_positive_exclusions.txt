@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Chatujme.cz
 Codolio
 DeviantArt
@@ -24,9 +25,7 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
-TikTok
 TryHackMe
 Velomania
 Vero
