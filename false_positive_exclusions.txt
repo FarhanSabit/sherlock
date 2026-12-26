@@ -3,22 +3,23 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Blogger
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
-GitHub
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
+LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -39,6 +40,7 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
