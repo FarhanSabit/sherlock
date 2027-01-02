@@ -5,7 +5,6 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
@@ -44,5 +43,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
